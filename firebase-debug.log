@@ -1,0 +1,99 @@
+[debug] [2025-03-01T09:43:10.218Z] ----------------------------------------------------------------------
+[debug] [2025-03-01T09:43:10.220Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\gpriy\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-03-01T09:43:10.220Z] CLI Version:   13.8.0
+[debug] [2025-03-01T09:43:10.220Z] Platform:      win32
+[debug] [2025-03-01T09:43:10.220Z] Node Version:  v20.12.2
+[debug] [2025-03-01T09:43:10.220Z] Time:          Sat Mar 01 2025 15:13:10 GMT+0530 (India Standard Time)
+[debug] [2025-03-01T09:43:10.220Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-01T09:43:10.291Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-01T09:43:10.291Z] > authorizing via signed-in user (priyansh.dev02@gmail.com)
+[debug] [2025-03-01T09:43:10.291Z] [iam] checking project budget-tracker-5f7c1 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-03-01T09:43:10.293Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/budget-tracker-5f7c1:testIamPermissions [none]
+[debug] [2025-03-01T09:43:10.294Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/budget-tracker-5f7c1:testIamPermissions x-goog-quota-user=projects/budget-tracker-5f7c1
+[debug] [2025-03-01T09:43:10.294Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/budget-tracker-5f7c1:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-01T09:43:12.290Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/budget-tracker-5f7c1:testIamPermissions 200
+[debug] [2025-03-01T09:43:12.290Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/budget-tracker-5f7c1:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-03-01T09:43:12.291Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/budget-tracker-5f7c1 [none]
+[debug] [2025-03-01T09:43:13.019Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/budget-tracker-5f7c1 200
+[debug] [2025-03-01T09:43:13.020Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/budget-tracker-5f7c1 {"projectId":"budget-tracker-5f7c1","projectNumber":"869948359682","displayName":"Budget Tracker","name":"projects/budget-tracker-5f7c1","resources":{"hostingSite":"budget-tracker-5f7c1"},"state":"ACTIVE","etag":"1_52f638da-28be-4f5b-8393-1d509d105087"}
+[info] 
+[info] === Deploying to 'budget-tracker-5f7c1'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-03-01T09:43:13.027Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions [none]
+[debug] [2025-03-01T09:43:13.027Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-03-01T09:43:18.999Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions 200
+[debug] [2025-03-01T09:43:18.999Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions {"name":"projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[budget-tracker-5f7c1]: beginning deploy... 
+[info] i  hosting[budget-tracker-5f7c1]: found 3 files in public 
+[debug] [2025-03-01T09:43:19.006Z] [hosting] uploading with 200 concurrency
+[debug] [2025-03-01T09:43:19.007Z] [hosting] hash cache [cHVibGlj] not populated
+[debug] [2025-03-01T09:43:19.016Z] [hosting] hash cache [cHVibGlj] stored for 3 files
+[debug] [2025-03-01T09:43:19.017Z] [hosting][hash queue][FINAL] {"max":6,"min":4,"avg":4.666666666666667,"active":0,"complete":3,"success":3,"errored":0,"retried":0,"total":3,"elapsed":8}
+[debug] [2025-03-01T09:43:19.017Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02:populateFiles [none]
+[debug] [2025-03-01T09:43:19.017Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02:populateFiles {"files":{"/styles.css":"18f593676f9f071f326b54739cad8bde501dae40062d171794cf06aa0b554df1","/index.html":"997499a5b2fbbdadea3286b3af77dffbfb33b82fcbe78b73c35e6a250c93dfdc","/app.js":"92b9c9e426493a6bccebfaeba243fa0226ab3bf9f61f7cbbe7bef78cf16ab3aa"}}
+[debug] [2025-03-01T09:43:19.661Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02:populateFiles 200
+[debug] [2025-03-01T09:43:19.661Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02:populateFiles {"uploadRequiredHashes":["18f593676f9f071f326b54739cad8bde501dae40062d171794cf06aa0b554df1","997499a5b2fbbdadea3286b3af77dffbfb33b82fcbe78b73c35e6a250c93dfdc","92b9c9e426493a6bccebfaeba243fa0226ab3bf9f61f7cbbe7bef78cf16ab3aa"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files"}
+[debug] [2025-03-01T09:43:19.663Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/18f593676f9f071f326b54739cad8bde501dae40062d171794cf06aa0b554df1 [none]
+[debug] [2025-03-01T09:43:19.663Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/18f593676f9f071f326b54739cad8bde501dae40062d171794cf06aa0b554df1 [stream]
+[debug] [2025-03-01T09:43:19.665Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/997499a5b2fbbdadea3286b3af77dffbfb33b82fcbe78b73c35e6a250c93dfdc [none]
+[debug] [2025-03-01T09:43:19.665Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/997499a5b2fbbdadea3286b3af77dffbfb33b82fcbe78b73c35e6a250c93dfdc [stream]
+[debug] [2025-03-01T09:43:19.666Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/92b9c9e426493a6bccebfaeba243fa0226ab3bf9f61f7cbbe7bef78cf16ab3aa [none]
+[debug] [2025-03-01T09:43:19.666Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/92b9c9e426493a6bccebfaeba243fa0226ab3bf9f61f7cbbe7bef78cf16ab3aa [stream]
+[debug] [2025-03-01T09:43:19.668Z] [hosting][populate queue][FINAL] {"max":648,"min":648,"avg":648,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":653}
+[debug] [2025-03-01T09:43:19.668Z] [hosting] uploads queued: 3
+[debug] [2025-03-01T09:43:22.795Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/18f593676f9f071f326b54739cad8bde501dae40062d171794cf06aa0b554df1 200
+[debug] [2025-03-01T09:43:22.796Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/18f593676f9f071f326b54739cad8bde501dae40062d171794cf06aa0b554df1 [stream]
+[debug] [2025-03-01T09:43:27.189Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/997499a5b2fbbdadea3286b3af77dffbfb33b82fcbe78b73c35e6a250c93dfdc 200
+[debug] [2025-03-01T09:43:27.189Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/997499a5b2fbbdadea3286b3af77dffbfb33b82fcbe78b73c35e6a250c93dfdc [stream]
+[debug] [2025-03-01T09:43:33.212Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/92b9c9e426493a6bccebfaeba243fa0226ab3bf9f61f7cbbe7bef78cf16ab3aa 200
+[debug] [2025-03-01T09:43:33.212Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02/files/92b9c9e426493a6bccebfaeba243fa0226ab3bf9f61f7cbbe7bef78cf16ab3aa [stream]
+[debug] [2025-03-01T09:43:33.212Z] [hosting][upload queue][FINAL] {"max":13550,"min":3135,"avg":8070.666666666667,"active":0,"complete":3,"success":3,"errored":0,"retried":0,"total":3,"elapsed":13551}
+[info] +  hosting[budget-tracker-5f7c1]: file upload complete 
+[debug] [2025-03-01T09:43:33.214Z] [hosting] deploy completed after 14213ms
+[debug] [2025-03-01T09:43:33.214Z] [
+  {
+    "config": {
+      "public": "public",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "budget-tracker-5f7c1"
+    },
+    "version": "projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02"
+  }
+]
+[info] i  hosting[budget-tracker-5f7c1]: finalizing version... 
+[debug] [2025-03-01T09:43:33.217Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02 updateMask=status%2Cconfig
+[debug] [2025-03-01T09:43:33.217Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02 {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2025-03-01T09:43:38.442Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02 200
+[debug] [2025-03-01T09:43:38.442Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02 {"name":"projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2025-03-01T09:43:14.580046Z","createUser":{"email":"priyansh.dev02@gmail.com"},"finalizeTime":"2025-03-01T09:43:37.706166Z","finalizeUser":{"email":"priyansh.dev02@gmail.com"}}
+[debug] [2025-03-01T09:43:38.442Z] [hosting] finalized version for budget-tracker-5f7c1:[object Object]
+[info] +  hosting[budget-tracker-5f7c1]: version finalized 
+[info] i  hosting[budget-tracker-5f7c1]: releasing new version... 
+[debug] [2025-03-01T09:43:38.445Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/channels/live/releases versionName=projects%2F869948359682%2Fsites%2Fbudget-tracker-5f7c1%2Fversions%2F9a82eebd9120ba02
+[debug] [2025-03-01T09:43:38.445Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/channels/live/releases {}
+[debug] [2025-03-01T09:43:39.233Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/channels/live/releases 200
+[debug] [2025-03-01T09:43:39.233Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/budget-tracker-5f7c1/channels/live/releases {"name":"projects/869948359682/sites/budget-tracker-5f7c1/channels/live/releases/1740822218027000","version":{"name":"projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2025-03-01T09:43:14.580046Z","createUser":{"email":"priyansh.dev02@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocInpL609rw6yb6UAyoUQURzPTSkurethOL__odg_-0DjZ0-DDs"},"finalizeTime":"2025-03-01T09:43:37.706166Z","finalizeUser":{"email":"priyansh.dev02@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocInpL609rw6yb6UAyoUQURzPTSkurethOL__odg_-0DjZ0-DDs"}},"type":"DEPLOY","releaseTime":"2025-03-01T09:43:38.027Z","releaseUser":{"email":"priyansh.dev02@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocInpL609rw6yb6UAyoUQURzPTSkurethOL__odg_-0DjZ0-DDs"}}
+[debug] [2025-03-01T09:43:39.233Z] [hosting] release: {"name":"projects/869948359682/sites/budget-tracker-5f7c1/channels/live/releases/1740822218027000","version":{"name":"projects/869948359682/sites/budget-tracker-5f7c1/versions/9a82eebd9120ba02","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2025-03-01T09:43:14.580046Z","createUser":{"email":"priyansh.dev02@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocInpL609rw6yb6UAyoUQURzPTSkurethOL__odg_-0DjZ0-DDs"},"finalizeTime":"2025-03-01T09:43:37.706166Z","finalizeUser":{"email":"priyansh.dev02@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocInpL609rw6yb6UAyoUQURzPTSkurethOL__odg_-0DjZ0-DDs"}},"type":"DEPLOY","releaseTime":"2025-03-01T09:43:38.027Z","releaseUser":{"email":"priyansh.dev02@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocInpL609rw6yb6UAyoUQURzPTSkurethOL__odg_-0DjZ0-DDs"}}
+[info] +  hosting[budget-tracker-5f7c1]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/budget-tracker-5f7c1/overview
+[info] Hosting URL: https://budget-tracker-5f7c1.web.app
+[debug] [2025-03-01T09:44:10.557Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\gpriy\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:267:49)
+    at listOnTimeout (node:internal/timers:573:17)
+    at process.processTimers (node:internal/timers:514:7)
+[error] 
+[error] Error: An unexpected error has occurred.
